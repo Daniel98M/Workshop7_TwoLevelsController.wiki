@@ -2,7 +2,7 @@
 En el transcurso de este estudio, se llevaron a cabo una serie de experimentos y análisis para evaluar el rendimiento y la eficacia del sistema implementado. A continuación se presentan los resultados obtenidos:
 
 Conexión a la Red WiFi:
-Se estableció una conexión estable y confiable a la red WiFi "Aservigraf", asegurando la disponibilidad constante del dispositivo en la red.
+Se estableció una conexión estable y confiable a la red WiFi, asegurando la disponibilidad constante del dispositivo en la red.
 
 Lectura Precisa de Temperatura:
 El sensor DS18B20 proporcionó lecturas de temperatura precisas y coherentes, permitiendo una monitorización fiable de las condiciones ambientales.
