@@ -11,8 +11,6 @@ Objetivos Clave:
 
 * Desarrollo del Tablero de Instrumentos: Mostrar nuestros datos en tiempo real y facilitar el análisis histórico. Publicar la temperatura actual y las alertas en un tablero de instrumentos fácil de usar desplegado en ThingSpeak. Esta plataforma no solo mostrará la temperatura actual, sino que también almacenará datos históricos para futuras referencias.
 
-* Documentación Integral: Preparar un informe detallado y bien documentado alojado en Bitbucket/GitHub. Este informe abarcará elementos esenciales como diagramas de actividad, documentación de código y procedimientos de prueba, proporcionando una visión completa del viaje de desarrollo de nuestro proyecto.
-
 * Demostración con Hardware Real: Mejorar nuestra comprensión mediante la creación de un video de 5 minutos que demuestre el proyecto en acción utilizando hardware real. Este video será un testimonio de nuestros esfuerzos colectivos y la funcionalidad de nuestra creación.
 
 * Esfuerzo Colaborativo:
