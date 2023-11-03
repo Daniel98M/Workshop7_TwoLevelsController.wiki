@@ -15,7 +15,7 @@ Objetivos Clave:
 
 * Demostración con Hardware Real: Mejorar nuestra comprensión mediante la creación de un video de 5 minutos que demuestre el proyecto en acción utilizando hardware real. Este video será un testimonio de nuestros esfuerzos colectivos y la funcionalidad de nuestra creación.
 
-Esfuerzo Colaborativo:
+* Esfuerzo Colaborativo:
 Fomentamos la colaboración activa y el intercambio de conocimientos dentro de nuestro equipo de taller. A medida que avanzamos en este proyecto, mantengámonos atentos a las instrucciones proporcionadas en nuestras clases. Al aprovechar nuestra experiencia y creatividad combinadas, estamos bien equipados para superar desafíos y alcanzar el éxito en este esfuerzo.
 
 ¡Embárquense en este emocionante viaje juntos, desafiemos los límites de nuestro conocimiento y habilidades en el ámbito de los sistemas integrados y dispositivos de IoT!
