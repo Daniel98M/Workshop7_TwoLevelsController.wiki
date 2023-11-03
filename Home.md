@@ -1,4 +1,5 @@
 # Workshop 7 - Two levels controller
+## Integrantes: Carlos Daniel Martinez Zarate; David Gonzalo Avellaneda Perico
 ¡Bienvenidos a la página de wiki de nuestro equipo de taller! En esta colaboración, exploraremos el fascinante mundo de los sistemas integrados y dispositivos de IoT. Estamos inmersos en un proyecto estimulante que implica la implementación de un sistema de control de 2 capas.
 
 Descripción del Proyecto:
